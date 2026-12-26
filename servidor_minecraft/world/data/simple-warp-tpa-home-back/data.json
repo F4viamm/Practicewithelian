@@ -1,0 +1,50 @@
+{
+  "maxHomes": 5,
+  "maxWarps": 5,
+  "teleportDelay": 0,
+  "teleportEffectsEnabled": false,
+  "backEnabled": false,
+  "homes": {
+    "a3564341-2f3c-3843-b850-82527c744183": [
+      {
+        "name": "mina",
+        "world": "minecraft:overworld",
+        "x": -4377.699999988079,
+        "y": -52.0,
+        "z": -3958.097472694994,
+        "yaw": -84.61838,
+        "pitch": 27.151718
+      },
+      {
+        "name": "superficie",
+        "world": "minecraft:overworld",
+        "x": -4244.627325257903,
+        "y": 72.0,
+        "z": -3952.785968873073,
+        "yaw": -119.322205,
+        "pitch": 25.972994
+      },
+      {
+        "name": "netherfuera",
+        "world": "minecraft:the_nether",
+        "x": -596.8734387198018,
+        "y": 48.0,
+        "z": -259.69999998807907,
+        "yaw": -41.11686,
+        "pitch": 28.129904
+      }
+    ],
+    "c1d0f6a2-de8e-3f9f-9061-2c2147dc3b61": [
+      {
+        "name": "spawn",
+        "world": "minecraft:overworld",
+        "x": -4393.7669689462855,
+        "y": 64.0625,
+        "z": -3769.6110355660867,
+        "yaw": -3.1041842,
+        "pitch": 8.828041
+      }
+    ]
+  },
+  "warps": {}
+}
